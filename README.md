@@ -328,3 +328,19 @@ This project demonstrates:
 - API testing using GET and POST requests.
 
 All four services were successfully built, started, and tested using Docker Compose.
+## Screenshots
+
+### 1. Docker Compose - All Services Running
+![Docker Compose Services](screenshots/01-docker-compose-ps.png)
+
+### 2. Gateway - User Service
+![User Service](screenshots/02-gateway-users.png)
+
+### 3. Gateway - Product Service
+![Product Service](screenshots/03-gateway-products.png)
+
+### 4. Create Order through Gateway
+![Create Order](screenshots/04-create-order.png)
+
+### 5. Retrieve Order through Gateway
+![Retrieve Order](screenshots/05-retrieve-order.png)
